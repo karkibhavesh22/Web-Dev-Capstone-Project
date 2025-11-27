@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Food Mania - Home</title>
+  <link rel="stylesheet" href="style.css" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+</head>
+<body>
+  <!-- Navbar -->
+  <header class="navbar">
+    <div class="container nav-content">
+      <div class="logo">Food <span>Mania</span></div>
+
+      <!-- Mobile menu toggle -->
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
+        ☰
+      </button>
+
+      <nav class="nav-links" id="navMenu">
+        <a href="#home">Home</a>
+        <a href="#categories">Categories</a>
+        <a href="#featured">Featured</a>
+        <a href="#reviews">Reviews</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <div class="nav-actions">
+        <button class="btn btn-outline" id="loginBtn">Login</button>
+        <button class="btn btn-primary" id="signupBtn">Sign Up</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero / Banner -->
+  <section id="home" class="hero">
+    <div class="container hero-content">
+      <div class="hero-text">
+        <h1>Order your favorite food from Food Mania</h1>
+        <p>Fast delivery from the best restaurants near you. Fresh, hot and delicious.</p>
+        <div class="hero-actions">
+          <input type="text" placeholder="Search for dishes or restaurants" class="search-input" />
+          <button class="btn btn-primary">Search</button>
+        </div>
+        <div class="hero-stats">
+          <div class="stat-item">
+            <h3>500+</h3>
+            <p>Restaurants</p>
+          </div>
+          <div class="stat-item">
+            <h3>1k+</h3>
+            <p>Dishes</p>
+          </div>
+          <div class="stat-item">
+            <h3>4.8</h3>
+            <p>Average Rating</p>
+          </div>
+        </div>
+      </div>
+      <div class="hero-image">
+        <div class="hero-card hover-card">
+          <img src="https://images.pexels.com/photos/4109130/pexels-photo-4109130.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Food" />
+          <div class="hero-card-info">
+            <h3>Special Combo</h3>
+            <p>Flat 30% OFF on first order</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Order by Category -->
+  <section id="categories" class="section">
+    <div class="container">
+      <div class="section-header">
+        <h2>Order by Category</h2>
+        <p>Choose from a variety of cuisines and food types.</p>
+      </div>
+      <div class="category-grid">
+        <div class="category-card hover-card">
+          <img src="https://images.pexels.com/photos/4109128/pexels-photo-4109128.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Pizza" />
+          <h3>Pizza</h3>
+          <p>Cheesy, crispy and hot.</p>
+        </div>
+        <div class="category-card hover-card">
+          <img src="https://images.pexels.com/photos/1639562/pexels-photo-1639562.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Burgers" />
+          <h3>Burgers</h3>
+          <p>Loaded with flavors.</p>
+        </div>
+        <div class="category-card hover-card">
+          <img src="https://images.pexels.com/photos/1279330/pexels-photo-1279330.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Desserts" />
+          <h3>Desserts</h3>
+          <p>Sweet treats for every mood.</p>
+        </div>
+        <div class="category-card hover-card">
+          <img src="salad.jpg" alt="Healthy" />
+          <h3>Healthy</h3>
+          <p>Salads, bowls and more.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Featured Restaurants -->
+  <section id="featured" class="section section-gray">
+    <div class="container">
+      <div class="section-header">
+        <h2>Featured Restaurants</h2>
+        <p>Handpicked places loved by Food Mania customers.</p>
+      </div>
+      <div class="restaurant-grid">
+        <div class="restaurant-card hover-card">
+          <img src="https://images.pexels.com/photos/262978/pexels-photo-262978.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Wow Momos" />
+          <div class="restaurant-info">
+            <h3>Wow! Momos</h3>
+            <p>Momos, Fast Food</p>
+            <div class="restaurant-meta">
+              <span class="rating">4.5 ★</span>
+              <span>30-40 min</span>
+              <span>₹200 for two</span>
+            </div>
+            <div class="restaurant-tag">Deal of the Day</div>
+          </div>
+        </div>
+
+        <div class="restaurant-card hover-card">
+          <img src="https://images.pexels.com/photos/315755/pexels-photo-315755.jpeg?auto=compress&cs=tinysrgb&w=600" alt="La Pinoz Pizza" />
+          <div class="restaurant-info">
+            <h3>La Pino'z Pizza</h3>
+            <p>Pizza, Italian</p>
+            <div class="restaurant-meta">
+              <span class="rating">4.3 ★</span>
+              <span>25-35 min</span>
+              <span>₹300 for two</span>
+            </div>
+            <div class="restaurant-tag restaurant-tag-alt">Flat 20% OFF</div>
+          </div>
+        </div>
+
+        <div class="restaurant-card hover-card">
+          <img src="https://images.pexels.com/photos/262978/pexels-photo-262978.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Haka" />
+          <div class="restaurant-info">
+            <h3>Haka</h3>
+            <p>Asian, Chinese</p>
+            <div class="restaurant-meta">
+              <span class="rating">4.6 ★</span>
+              <span>35-45 min</span>
+              <span>₹350 for two</span>
+            </div>
+            <div class="restaurant-tag">Buy 1 Get 1</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Customer Reviews -->
+  <section id="reviews" class="section">
+    <div class="container">
+      <div class="section-header">
+        <h2>What our customers say</h2>
+        <p>Real feedback from people who love Food Mania.</p>
+      </div>
+      <div class="reviews-grid">
+        <div class="review-card hover-card">
+          <p class="review-text">
+            “Food Mania makes it so easy to order from my favorite places. Delivery is always on time.”
+          </p>
+          <h4>Rahul Sharma</h4>
+          <span class="review-rating">★★★★★</span>
+        </div>
+        <div class="review-card hover-card">
+          <p class="review-text">
+            “Clean UI, simple ordering and great deals. Food Mania is my go-to app now.”
+          </p>
+          <h4>Priya Verma</h4>
+          <span class="review-rating">★★★★☆</span>
+        </div>
+        <div class="review-card hover-card">
+          <p class="review-text">
+            “Love the variety of restaurants and categories. Highly recommend it to everyone.”
+          </p>
+          <h4>Aman Gupta</h4>
+          <span class="review-rating">★★★★★</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer id="contact" class="footer">
+    <div class="container footer-content">
+      <div>
+        <h3>Food Mania</h3>
+        <p>Order food from the best restaurants in your city with a few clicks.</p>
+      </div>
+      <div>
+        <h4>Company</h4>
+        <ul>
+          <li><a href="#home">About</a></li>
+          <li><a href="#featured">Restaurants</a></li>
+          <li><a href="#reviews">Testimonials</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Support</h4>
+        <ul>
+          <li><a href="#">Help Center</a></li>
+          <li><a href="#">Terms & Policy</a></li>
+          <li><a href="#">FAQs</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Get the app</h4>
+        <button class="btn btn-outline full">App Store</button>
+        <button class="btn btn-outline full">Google Play</button>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2025 Food Mania. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- Simple modal for Login / Signup -->
+  <div class="overlay" id="authOverlay">
+    <div class="auth-modal hover-card">
+      <h2 id="authTitle">Login</h2>
+      <input type="email" placeholder="Email" />
+      <input type="password" placeholder="Password" />
+      <button class="btn btn-primary full">Continue</button>
+      <button class="btn btn-outline full" onclick="document.getElementById('authOverlay').style.display='none'">
+        Close
+      </button>
+    </div>
+  </div>
+
+  <script>
+    const overlay = document.getElementById('authOverlay');
+    const authTitle = document.getElementById('authTitle');
+    const loginBtn = document.getElementById('loginBtn');
+    const signupBtn = document.getElementById('signupBtn');
+    const navToggle = document.getElementById('navToggle');
+    const navMenu = document.getElementById('navMenu');
+
+    loginBtn.onclick = () => {
+      authTitle.textContent = 'Login';
+      overlay.style.display = 'flex';
+    };
+
+    signupBtn.onclick = () => {
+      authTitle.textContent = 'Sign Up';
+      overlay.style.display = 'flex';
+    };
+
+    navToggle.onclick = () => {
+      navMenu.classList.toggle('open');
+    };
+
+    overlay.addEventListener('click', (e) => {
+      if (e.target === overlay) {
+        overlay.style.display = 'none';
+      }
+    });
+  </script>
+</body>
+</html>
